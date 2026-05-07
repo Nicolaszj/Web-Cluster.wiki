@@ -56,8 +56,7 @@ La solución implementa un esquema:
 
 > Insertar aquí la **Imagen 1** (arquitectura general PIBL + TWS)
 
-![Arquitectura general PIBL-TWS](image1)
-
+<img width="2091" height="816" alt="deployment" src="https://github.com/user-attachments/assets/6b5f1b08-ea5b-49d1-9813-32d11db0522b" />
 **Descripción sugerida:**  
 Este diagrama muestra la interacción de alto nivel entre cliente, PIBL y TWS, incluyendo parseo HTTP, decisión de caché, Round Robin, logger y flujo de respuesta.
 
@@ -67,7 +66,7 @@ Este diagrama muestra la interacción de alto nivel entre cliente, PIBL y TWS, i
 
 > Insertar aquí la **Imagen 2** (vista complementaria de arquitectura o desglose por módulos)
 
-![Vista de componentes](image2)
+<img width="1589" height="2236" alt="componentes" src="https://github.com/user-attachments/assets/5450d5bd-64c9-4665-853d-46e6143cb3bb" />
 
 **Descripción sugerida:**  
 Se detalla la organización interna de módulos por componente y su relación con la ejecución concurrente y construcción de respuestas HTTP.
@@ -78,7 +77,7 @@ Se detalla la organización interna de módulos por componente y su relación co
 
 > Insertar aquí la **Imagen 3** (secuencias HIT, MISS, EXPIRED con TTL)
 
-![Secuencias de cache HIT-MISS-EXPIRED](image3)
+<img width="1162" height="1659" alt="secuencia" src="https://github.com/user-attachments/assets/cb01d43f-c2d9-459e-b252-be72411a3818" />
 
 **Descripción sugerida:**  
 Se representan los tres escenarios del caché del PIBL:
