@@ -9,7 +9,6 @@
 
 ## 2. Integrantes y roles
 
-> Ajustados con base en la documentación técnica y distribución por ramas/componentes.
 
 - **Nicolás Zapata Jurado**
   - Liderazgo técnico de integración.
@@ -54,32 +53,26 @@ La solución implementa un esquema:
 
 ## 4.1 Diagrama de arquitectura general (Imagen 1)
 
-> Insertar aquí la **Imagen 1** (arquitectura general PIBL + TWS)
 
 <img width="2091" height="816" alt="deployment" src="https://github.com/user-attachments/assets/6b5f1b08-ea5b-49d1-9813-32d11db0522b" />
-**Descripción sugerida:**  
 Este diagrama muestra la interacción de alto nivel entre cliente, PIBL y TWS, incluyendo parseo HTTP, decisión de caché, Round Robin, logger y flujo de respuesta.
 
 ---
 
 ## 4.2 Diagrama complementario / vista de componentes (Imagen 2)
 
-> Insertar aquí la **Imagen 2** (vista complementaria de arquitectura o desglose por módulos)
 
 <img width="1589" height="2236" alt="componentes" src="https://github.com/user-attachments/assets/5450d5bd-64c9-4665-853d-46e6143cb3bb" />
 
-**Descripción sugerida:**  
 Se detalla la organización interna de módulos por componente y su relación con la ejecución concurrente y construcción de respuestas HTTP.
 
 ---
 
 ## 4.3 Diagramas de secuencia de caché (Imagen 3)
 
-> Insertar aquí la **Imagen 3** (secuencias HIT, MISS, EXPIRED con TTL)
 
 <img width="1162" height="1659" alt="secuencia" src="https://github.com/user-attachments/assets/cb01d43f-c2d9-459e-b252-be72411a3818" />
 
-**Descripción sugerida:**  
 Se representan los tres escenarios del caché del PIBL:
 1. **CACHE HIT:** respuesta servida desde disco sin contactar backend.  
 2. **CACHE MISS:** consulta a backend y almacenamiento posterior.  
@@ -89,11 +82,9 @@ Se representan los tres escenarios del caché del PIBL:
 
 ## 4.4 Evidencia de lineamientos de entrega (Imagen 4)
 
-> Insertar aquí la **Imagen 4** (captura del buzón/instrucciones del curso)
 
 ![Lineamientos de entrega](image4)
 
-**Descripción sugerida:**  
 Captura con los requisitos formales de entrega: documentación de diseño/implementación y video explicativo disponible para revisión docente.
 
 ---
@@ -111,7 +102,6 @@ Captura con los requisitos formales de entrega: documentación de diseño/implem
 
 ## 6. Compilación y ejecución
 
-> Ajustar comandos exactos a los definitivos del repositorio final.
 
 ### 6.1 PIBL
 ```bash
@@ -144,7 +134,6 @@ gcc -Wall -Wextra -pthread -o server server.c ...
 
 ## 8. Evidencia de pruebas y resultados
 
-> Incluir capturas, logs y comandos ejecutados para demostrar:
 - Concurrencia.
 - Balanceo Round Robin.
 - Caché con TTL (HIT/MISS/EXPIRED).
@@ -158,7 +147,6 @@ gcc -Wall -Wextra -pthread -o server server.c ...
 **Link del video (YouTube/Drive):**  
 `[PEGAR_AQUÍ_URL_DEL_VIDEO]`
 
-> Recomendación: mantener acceso “cualquiera con el enlace” y verificar reproducción sin permisos adicionales.
 
 ---
 
